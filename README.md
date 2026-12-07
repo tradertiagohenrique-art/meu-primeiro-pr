@@ -20,5 +20,5 @@ abrir um PR e fundir no `main`.
 
 - [x] Criar um repositório local e enviar para o GitHub
 - [x] Abrir uma branch separada da `main` para uma mudança
-- [ ] Revisar e fundir um Pull Request
+- [x] Revisar e fundir um Pull Request
 - [ ] Colaborar em um projeto público de outra pessoa
